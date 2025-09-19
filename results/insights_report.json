@@ -1,0 +1,48 @@
+{
+  "analysis_date": "2025-09-19 05:16:16",
+  "dataset_shape": [
+    9994,
+    26
+  ],
+  "insights": {
+    "top_products_revenue": {
+      "top_5_products": [
+        "Canon imageCLASS 2200 Advanced Copier",
+        "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+        "Cisco TelePresence System EX90 Videoconferencing Unit",
+        "HON 5400 Series Task Chairs for Big and Tall",
+        "GBC DocuBind TL300 Electric Binding System"
+      ],
+      "revenue_percentage": 6.677071459043803,
+      "insight": "Top 5 products drive 6.7% of total revenue"
+    },
+    "category_performance": {
+      "best_category": "Technology",
+      "worst_category": "Office Supplies",
+      "best_category_sales": 836154.03,
+      "worst_category_sales": 719047.03,
+      "insight": "Technology is the top-performing category with $836,154 in sales"
+    },
+    "regional_performance": {
+      "best_region": "West",
+      "worst_region": "South",
+      "best_region_sales": 725457.82,
+      "worst_region_sales": 391721.9,
+      "insight": "West is the top-performing region with $725,458 in sales"
+    },
+    "time_trends": {
+      "best_month": "11",
+      "worst_month": "2",
+      "best_month_sales": 88115.26775,
+      "worst_month_sales": 14937.812849999998,
+      "insight": "Month 11 typically has the highest sales ($88,115 average)"
+    },
+    "customer_segments": {
+      "total_customers": 793,
+      "high_value_customers": 2,
+      "top_customer": "Sean Miller",
+      "top_customer_sales": 25043.05,
+      "insight": "Top customer Sean Miller has generated $25,043 in sales"
+    }
+  }
+}

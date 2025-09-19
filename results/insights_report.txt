@@ -1,0 +1,21 @@
+SALES PERFORMANCE DASHBOARD - INSIGHTS REPORT
+==================================================
+
+Analysis Date: 2025-09-19 05:16:16
+Dataset Shape: (9994, 26)
+
+TOP PRODUCTS REVENUE:
+  Top 5 products drive 6.7% of total revenue
+
+CATEGORY PERFORMANCE:
+  Technology is the top-performing category with $836,154 in sales
+
+REGIONAL PERFORMANCE:
+  West is the top-performing region with $725,458 in sales
+
+TIME TRENDS:
+  Month 11 typically has the highest sales ($88,115 average)
+
+CUSTOMER SEGMENTS:
+  Top customer Sean Miller has generated $25,043 in sales
+
